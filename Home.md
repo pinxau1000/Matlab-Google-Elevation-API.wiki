@@ -26,6 +26,7 @@ Returns SAMPLES points of elevation, resolution, latitudes and longitudes from t
 
 ###### Function Parameters 
 ALL THE PARAMETERS OF THIS FUNCTION ARE REQUIRED!
+
 Parameter | Description | Input Range | Data Type | Unit
 ---|---|:---:|---:|:---:
 latitude1 | Latitude of the first coordinate | -90<lat<90 | Numeric | Degrees (º)
